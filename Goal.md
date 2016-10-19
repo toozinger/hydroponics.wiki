@@ -1,1 +1,3 @@
-# The goal is to create a very automated hydroponics system
+#Goal
+
+The goal is to create a very automated hydroponics system
